@@ -18,7 +18,7 @@
 
 ### About Me
 
-Hi, I'm Salman Ansari — a freelance developer currently pursuing my undergraduate degree in Computer Science at Birla Institute of Technology (BIT), Mesra.
+Hi, I'm Salman Ansari — a freelance developer currently pursuing my postgraduate degree in Computer Science at Birla Institute of Technology (BIT), Mesra.
 
 I work with teams, startups, and clients worldwide as an independent **freelancer**, architecting robust full-stack platforms and high-performance systems. Driven by first-principles problem solving and clean craftsmanship, I focus on building reliable software that solves real-world challenges with speed and precision.
 
