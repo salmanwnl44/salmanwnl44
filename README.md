@@ -4,8 +4,7 @@
 
 <br/>
 
-[![Open Source Contributor](https://img.shields.io/badge/Open%20Source-Contributor%20%40%20openclaw-10b981?style=flat&logo=github&logoColor=white)]
-&nbsp;
+[Open Source Contributor]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fsalmanwnl-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/salmanwnl)
 &nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-@salmanwnl-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/salmanwnl)
