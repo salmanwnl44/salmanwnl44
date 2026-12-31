@@ -4,7 +4,7 @@
 
 <br/>
 
-[Open Source Contributor]
+[![Open Source Contributor]]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fsalmanwnl-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/salmanwnl)
 &nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-@salmanwnl-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/salmanwnl)
